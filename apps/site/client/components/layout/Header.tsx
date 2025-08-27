@@ -3,7 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X, ShoppingBag, User, Search } from "lucide-react";
 import { cn } from "@/lib/utils";
-import PradoIcon  from "../../../public/icon-prado.png"
+import logo from "/icon-prado.png"
 
 const navigationItems = [
   { name: "Home", href: "/" },
@@ -24,9 +24,11 @@ export function Header() {
           {/* Logo */}
           <div className="flex-shrink-0">
             <Link to="/" className="flex items-center">
-              <div className="font-display text-2xl font-black text-gray-900">
-               Prado
-              </div>
+              <img
+                src={logo}
+                alt="Prado"
+                className="max-h-20 w-auto h-auto"
+              />
             </Link>
           </div>
 

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Facebook, Instagram, Twitter, Mail, Phone, MapPin } from "lucide-react";
-
+import logo from "/icon-prado.png"
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -12,21 +12,21 @@ export function Footer() {
   ];
 
   const socialLinks = [
-    { 
-      name: "Facebook", 
-      href: "https://facebook.com/stride", 
+    {
+      name: "Facebook",
+      href: "https://facebook.com/stride",
       icon: Facebook,
       color: "hover:text-blue-600"
     },
-    { 
-      name: "Instagram", 
-      href: "https://instagram.com/stride", 
+    {
+      name: "Instagram",
+      href: "https://instagram.com/stride",
       icon: Instagram,
       color: "hover:text-pink-600"
     },
-    { 
-      name: "Twitter", 
-      href: "https://twitter.com/stride", 
+    {
+      name: "Twitter",
+      href: "https://twitter.com/stride",
       icon: Twitter,
       color: "hover:text-blue-400"
     },
@@ -41,25 +41,29 @@ export function Footer() {
             <div className="mb-6">
               <Link to="/" className="flex items-center">
                 <div className="font-display text-3xl font-black text-gray-900">
-                  Prado Calçados
+                  <img
+                    src={logo}
+                    alt="Prado"
+                    className="max-h-20 w-auto h-auto"
+                  />
                 </div>
               </Link>
               <p className="mt-3 text-gray-600 max-w-md">
-                Premium footwear designed for comfort, style, and performance. 
-                Step into excellence with STRIDE's innovative collection of shoes 
+                Premium footwear designed for comfort, style, and performance.
+                Step into excellence with STRIDE's innovative collection of shoes
                 crafted for every lifestyle.
               </p>
             </div>
-            
+
             {/* Contact Info */}
             <div className="space-y-3">
               <div className="flex items-center gap-3 text-gray-600">
                 <Phone className="h-5 w-5 text-brand-red-600" />
-                <span>+1 (555) 123-STRIDE</span>
+                <span>+55 (19) 9925-6810 variavel</span>
               </div>
               <div className="flex items-center gap-3 text-gray-600">
                 <Mail className="h-5 w-5 text-brand-red-600" />
-                <span>hello@stride.com</span>
+                <span>variavel@pradocalcados.com.br</span>
               </div>
               <div className="flex items-center gap-3 text-gray-600">
                 <MapPin className="h-5 w-5 text-brand-red-600" />
@@ -154,7 +158,7 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-gray-200">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-600 text-sm">
-              © {currentYear} STRIDE. All rights reserved.
+              © {currentYear} Prado Calçados. Todos os direitos reservados.
             </p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <Link
